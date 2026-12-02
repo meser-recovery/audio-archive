@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "1388e68e-0b49-58b1-860e-71a6ea412780",
+  "workflow": "announcement",
+  "draftRevision": 1,
+  "sourceSessionRevision": 2,
+  "savedAt": "2026-12-02T21:57:59.252Z",
+  "payloadSchema": "announcement/v1",
+  "payload": {
+    "trackIds": [
+      "b5910b0c-64b8-83a0-bf75-ace265163f28"
+    ]
+  }
+}
