@@ -4,8 +4,8 @@
   "transactionId": "942a08b3-a954-58d7-9289-395dede2833e",
   "idempotencyHash": "f6b014cd045cc60a41ad35be0f7c87093e43f8aa59f708903f2bc23ce00cd241",
   "requestFingerprint": "7e12b4103116b54b90b08faf48deaa56ae7b9ded0f0562fd8152373ba026d19b",
-  "revision": 4,
-  "state": "finalizing",
+  "revision": 5,
+  "state": "finalized",
   "sessionId": "1388e68e-0b49-58b1-860e-71a6ea412780",
   "workflow": "announcement",
   "outputId": "9ce20c88-f155-81be-9630-e9caec7e2e4a",
@@ -2607,8 +2607,36 @@
       "pauseCount": 153
     }
   },
-  "outputDescriptor": null,
+  "outputDescriptor": {
+    "outputId": "9ce20c88-f155-81be-9630-e9caec7e2e4a",
+    "version": 1,
+    "sessionId": "1388e68e-0b49-58b1-860e-71a6ea412780",
+    "createdAt": "2026-12-02T21:58:35.341Z",
+    "blobId": "024e0d0a-e7e9-8108-b632-8279c89e5d30",
+    "sizeBytes": 21408945,
+    "sha256": "b01a6c151a0e22014c38308adaaab01b49e83f7049d9d274b0ea9cf8802a26ec",
+    "parts": [
+      {
+        "partNumber": 1,
+        "sizeBytes": 16777216,
+        "sha256": "f1756722cadf3768ab45df2dafc4410d98ab28ad8ca5238ef96d7123bc3b7013",
+        "assetName": "blob-024e0d0a-e7e9-8108-b632-8279c89e5d30-part-0001.bin",
+        "assetId": 824283308,
+        "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-1388e68e-0b49-58b1-860e-71a6ea412780/blob-024e0d0a-e7e9-8108-b632-8279c89e5d30-part-0001.bin"
+      },
+      {
+        "partNumber": 2,
+        "sizeBytes": 4631729,
+        "sha256": "831e95207dd286b8b00050bc6ce531fd954702f175a8961db897ca0e4289ba06",
+        "assetName": "blob-024e0d0a-e7e9-8108-b632-8279c89e5d30-part-0002.bin",
+        "assetId": 824283902,
+        "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-1388e68e-0b49-58b1-860e-71a6ea412780/blob-024e0d0a-e7e9-8108-b632-8279c89e5d30-part-0002.bin"
+      }
+    ],
+    "recipeSnapshotRef": "recipes/1388e68e-0b49-58b1-860e-71a6ea412780/announcement/9ce20c88-f155-81be-9630-e9caec7e2e4a.json",
+    "processorVersion": "s07-v1"
+  },
   "failure": null,
   "createdAt": "2026-12-02T21:58:35.341Z",
-  "updatedAt": "2026-12-02T21:58:59.413Z"
+  "updatedAt": "2026-12-02T21:59:07.673Z"
 }
