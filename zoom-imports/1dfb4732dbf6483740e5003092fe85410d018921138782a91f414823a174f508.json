@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "id": "1dfb4732dbf6483740e5003092fe85410d018921138782a91f414823a174f508",
+  "revision": 1,
+  "connectionId": "603c0548-ab43-46ff-8dfd-68a60f90c60d",
+  "connectionRevision": 1,
+  "occurrenceUuid": "5i1RWPDeSCO73cscM3ZGdw==",
+  "recordedAt": "2026-11-30T17:28:34Z",
+  "title": "Zoom · 30.11.2026, 20:28 МСК",
+  "files": [
+    {
+      "id": "4bc784d4-fc14-4425-8089-8316e0110943",
+      "name": "Audio only - רונית.m4a",
+      "sizeBytes": 27085501,
+      "startTime": "2026-11-30T18:23:50Z",
+      "endTime": "2026-11-30T19:16:03Z"
+    },
+    {
+      "id": "459c18dc-ace4-4e44-9fe7-0333dd1c3f55",
+      "name": "Audio only - AF.m4a",
+      "sizeBytes": 23449726,
+      "startTime": "2026-11-30T18:23:50Z",
+      "endTime": "2026-11-30T19:16:03Z"
+    },
+    {
+      "id": "6e703a38-5652-4421-9879-6d448a5ce912",
+      "name": "Audio only - Zhenya - ז'ניה.m4a",
+      "sizeBytes": 8958287,
+      "startTime": "2026-11-30T18:23:50Z",
+      "endTime": "2026-11-30T19:16:03Z"
+    },
+    {
+      "id": "b3a53a29-bc08-4b8e-b70f-a5baea5b836a",
+      "name": "Audio only - Мирра.m4a",
+      "sizeBytes": 2064683,
+      "startTime": "2026-11-30T18:23:50Z",
+      "endTime": "2026-11-30T19:16:03Z"
+    },
+    {
+      "id": "acef2f4c-9f8a-4bcd-90e7-c131b3912479",
+      "name": "Audio only - Nata.m4a",
+      "sizeBytes": 1888785,
+      "startTime": "2026-11-30T18:23:50Z",
+      "endTime": "2026-11-30T19:16:03Z"
+    },
+    {
+      "id": "a882da8e-3a30-4136-85d9-73ed1fcec208",
+      "name": "Audio only - Гульфия.m4a",
+      "sizeBytes": 1826181,
+      "startTime": "2026-11-30T18:23:50Z",
+      "endTime": "2026-11-30T19:16:03Z"
+    },
+    {
+      "id": "928b5c30-8828-4564-94ae-714256e12ac2",
+      "name": "Audio only - Andrey Simkin.m4a",
+      "sizeBytes": 1809434,
+      "startTime": "2026-11-30T18:23:50Z",
+      "endTime": "2026-11-30T19:16:03Z"
+    }
+  ],
+  "idempotencyKey": "zoom:1dfb4732dbf6483740e5003092fe85410d018921138782a91f414823a174f508",
+  "transactionId": "1388e68e-0b49-58b1-860e-71a6ea412780",
+  "state": "reserved",
+  "plan": null
+}
