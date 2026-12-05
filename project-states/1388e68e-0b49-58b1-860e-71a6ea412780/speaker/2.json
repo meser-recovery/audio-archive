@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "1388e68e-0b49-58b1-860e-71a6ea412780",
+  "workflow": "speaker",
+  "draftRevision": 2,
+  "sourceSessionRevision": 6,
+  "savedAt": "2026-12-05T13:48:40.802Z",
+  "payloadSchema": "speaker/v1",
+  "payload": {
+    "trackIds": [
+      "02e2d245-20be-8070-b36e-a21c87e1e837",
+      "b5910b0c-64b8-83a0-bf75-ace265163f28",
+      "0476464e-d65f-82f2-a25b-cdc5596e0950",
+      "9d05f81f-fed3-85d3-93e5-fcd6f5e05dea",
+      "bfa7cdb3-3ec9-854a-83ff-ea67e8a7d02e",
+      "3b568c70-e97b-84d3-a333-eb941bdedfed",
+      "09cbc51b-f23a-8279-80d1-974eab1f7b43"
+    ],
+    "excludedTrackIds": [
+      "09cbc51b-f23a-8279-80d1-974eab1f7b43"
+    ],
+    "globalCuts": [],
+    "trackSilenceRegions": [
+      {
+        "regionId": "c1d32e9e-27f9-467a-84b6-ad7737235a62",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 8.813293,
+        "endSeconds": 10.422068
+      },
+      {
+        "regionId": "1ba1da3a-a73c-44cb-9c74-5ec8a45d2743",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 16.577387,
+        "endSeconds": 17.556642
+      },
+      {
+        "regionId": "70414c24-e226-4dbf-9532-080f1e22c10e",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 25.063355,
+        "endSeconds": 25.732943
+      },
+      {
+        "regionId": "eddbb5fd-119a-4a09-a46a-27c857b42ba2",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 26.77857,
+        "endSeconds": 27.529578
+      },
+      {
+        "regionId": "6c86bd2d-38e8-49da-89f9-134a8ff2f605",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 62.709125,
+        "endSeconds": 63.224522
+      },
+      {
+        "regionId": "ded3dc27-0dd3-4752-8f59-9216ae12af61",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 85.940649,
+        "endSeconds": 86.194147
+      },
+      {
+        "regionId": "4da7f97a-4855-4fdd-923e-efee8651befb",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 119.33202,
+        "endSeconds": 119.557351
+      },
+      {
+        "regionId": "b0421058-efac-423c-b09e-44c7ef682731",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 129.425011,
+        "endSeconds": 130.086923
+      },
+      {
+        "regionId": "161b8f10-b47d-42e8-91b5-3b227a175caf",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 145.470519,
+        "endSeconds": 146.010377
+      },
+      {
+        "regionId": "88cca53e-d075-4479-b850-3534ecb8c156",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 184.47641,
+        "endSeconds": 185.246294
+      },
+      {
+        "regionId": "4758c0d8-a630-4aea-aca9-950f6f316986",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 198.69578,
+        "endSeconds": 199.038472
+      },
+      {
+        "regionId": "35b05922-c88e-4271-b71a-3b49c703536f",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 267.107483,
+        "endSeconds": 268.281087
+      },
+      {
+        "regionId": "4fffd283-482b-427f-8b7c-ed83e7f7c076",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 293.630925,
+        "endSeconds": 293.823396
+      },
+      {
+        "regionId": "2f54df9d-28e2-4a7c-874f-89708c616748",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 326.146658,
+        "endSeconds": 326.214856
+      },
+      {
+        "regionId": "49c34d06-d7fa-477c-85da-71e959b4f012",
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "startSeconds": 360.658343,
+        "endSeconds": 362.284456
+      },
+      {
+        "regionId": "7ddcd685-8959-4f83-a5ba-c821bbe12a72",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 54.278697,
+        "endSeconds": 54.610024
+      },
+      {
+        "regionId": "ad121dda-212d-413e-8ac9-960ca51e3c29",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 69.69644,
+        "endSeconds": 70.329642
+      },
+      {
+        "regionId": "e583eba8-8294-4cff-a81c-b6c24fac0b33",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 81.570149,
+        "endSeconds": 81.753231
+      },
+      {
+        "regionId": "b5a8c2df-2190-4ff4-bbd5-30270f873a19",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 83.997161,
+        "endSeconds": 84.832767
+      },
+      {
+        "regionId": "7424e4d1-5846-45a4-8867-e84c359cda6e",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 103.225483,
+        "endSeconds": 103.577565
+      },
+      {
+        "regionId": "ff895f85-f403-463f-8044-48d2800e894c",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 143.653781,
+        "endSeconds": 144.123223
+      },
+      {
+        "regionId": "16fa5474-7d1f-4dfb-aec5-c0ae03b7de0e",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 165.079089,
+        "endSeconds": 165.38892
+      },
+      {
+        "regionId": "607c523a-125e-43eb-8903-582d9869594e",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 179.98855,
+        "endSeconds": 180.523713
+      },
+      {
+        "regionId": "f89c017c-177d-4f7c-994f-6f7699d5cf1e",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 192.33486,
+        "endSeconds": 192.794913
+      },
+      {
+        "regionId": "13a6419e-5fe5-4260-a4da-d255134b5c13",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 205.221016,
+        "endSeconds": 205.483903
+      },
+      {
+        "regionId": "e909c151-515e-4723-a04b-ab372ad38720",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 225.026751,
+        "endSeconds": 226.003189
+      },
+      {
+        "regionId": "65dcb59b-3d69-4c8c-87c1-b22de4b833be",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 231.026213,
+        "endSeconds": 232.443926
+      },
+      {
+        "regionId": "d8983eed-de06-4cad-812b-984bc637292a",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 254.484202,
+        "endSeconds": 257.793764
+      },
+      {
+        "regionId": "a4efc18c-2d4e-497c-840c-f8bb8e107629",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 284.340679,
+        "endSeconds": 286.424999
+      },
+      {
+        "regionId": "018416f0-3317-4eb2-b057-5d6c487ea49c",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 288.739345,
+        "endSeconds": 288.997538
+      },
+      {
+        "regionId": "b520c283-3edc-4860-bee6-dece18350cfb",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 301.212405,
+        "endSeconds": 301.479986
+      },
+      {
+        "regionId": "79abad35-fa61-4e3c-877c-ce84777f727f",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 319.088735,
+        "endSeconds": 320.360922
+      },
+      {
+        "regionId": "d1e397b7-e1dd-4286-a38a-d49b621967e5",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 322.53913,
+        "endSeconds": 323.689261
+      },
+      {
+        "regionId": "ddbf12f5-853e-41b8-92da-eb88b7aad870",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 326.2624,
+        "endSeconds": 326.4576
+      },
+      {
+        "regionId": "30debdc7-d2a0-4987-887b-2c90fdec04ba",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 344.329457,
+        "endSeconds": 347.262268
+      },
+      {
+        "regionId": "77672bf8-fb88-4c76-bd37-02b32acafadd",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 355.378315,
+        "endSeconds": 357.502909
+      },
+      {
+        "regionId": "e24b0509-e3c3-4ccd-8704-9fd7da6919b5",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 363.25238,
+        "endSeconds": 363.852493
+      },
+      {
+        "regionId": "44f0da8e-32ff-4de5-8387-c842682dd1bc",
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "startSeconds": 366.059361,
+        "endSeconds": 366.611078
+      },
+      {
+        "regionId": "1587d3c7-d66b-457c-b7cd-3bc1664c43a4",
+        "trackId": "9d05f81f-fed3-85d3-93e5-fcd6f5e05dea",
+        "startSeconds": 11.890952,
+        "endSeconds": 13.080045
+      }
+    ],
+    "trackProcessing": [
+      {
+        "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+        "enhancement": "gentle",
+        "leveling": "on",
+        "compression": "off"
+      },
+      {
+        "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+        "enhancement": "gentle",
+        "leveling": "on",
+        "compression": "off"
+      },
+      {
+        "trackId": "0476464e-d65f-82f2-a25b-cdc5596e0950",
+        "enhancement": "gentle",
+        "leveling": "on",
+        "compression": "off"
+      },
+      {
+        "trackId": "9d05f81f-fed3-85d3-93e5-fcd6f5e05dea",
+        "enhancement": "gentle",
+        "leveling": "on",
+        "compression": "off"
+      },
+      {
+        "trackId": "bfa7cdb3-3ec9-854a-83ff-ea67e8a7d02e",
+        "enhancement": "gentle",
+        "leveling": "on",
+        "compression": "off"
+      },
+      {
+        "trackId": "3b568c70-e97b-84d3-a333-eb941bdedfed",
+        "enhancement": "gentle",
+        "leveling": "on",
+        "compression": "off"
+      },
+      {
+        "trackId": "09cbc51b-f23a-8279-80d1-974eab1f7b43",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "trackId": "02e2d245-20be-8070-b36e-a21c87e1e837",
+      "blobId": "0442fcf1-0a45-8313-94a7-98f58f9e0967",
+      "ordinal": 1,
+      "originalName": "Audio only - רונית.m4a",
+      "mediaType": "audio/mp4",
+      "sizeBytes": 27085501,
+      "sha256": "99ee920259e27323257af1094a87e56a1de36a7db40873d5234117276753ec04"
+    },
+    {
+      "trackId": "b5910b0c-64b8-83a0-bf75-ace265163f28",
+      "blobId": "efe8e26e-b42c-857b-b001-01a4d71d82f7",
+      "ordinal": 2,
+      "originalName": "Audio only - AF.m4a",
+      "mediaType": "audio/mp4",
+      "sizeBytes": 23449726,
+      "sha256": "2ed7d6ebbc0added283521ab08c4c6416c3d1ccdc3c2a37cf341665273ea50f2"
+    },
+    {
+      "trackId": "0476464e-d65f-82f2-a25b-cdc5596e0950",
+      "blobId": "d8e56514-5aea-8d52-834c-9a5939781d01",
+      "ordinal": 3,
+      "originalName": "Audio only - Zhenya - ז'ניה.m4a",
+      "mediaType": "audio/mp4",
+      "sizeBytes": 8958287,
+      "sha256": "9a00e0fd0f52ac71d68410b4854cdff3bc0a60892e3b3c05988f62a89d5be73c"
+    },
+    {
+      "trackId": "9d05f81f-fed3-85d3-93e5-fcd6f5e05dea",
+      "blobId": "037a9507-053f-8318-b57a-572bf231a376",
+      "ordinal": 4,
+      "originalName": "Audio only - Мирра.m4a",
+      "mediaType": "audio/mp4",
+      "sizeBytes": 2064683,
+      "sha256": "ae0871d78f7983233b7e6159d0d53cf984bae7b0c90682021d47ab8be071e504"
+    },
+    {
+      "trackId": "bfa7cdb3-3ec9-854a-83ff-ea67e8a7d02e",
+      "blobId": "76ee2cf2-42d9-8c48-8153-4b88f7ea4ef0",
+      "ordinal": 5,
+      "originalName": "Audio only - Nata.m4a",
+      "mediaType": "audio/mp4",
+      "sizeBytes": 1888785,
+      "sha256": "a8f9a741d449e5d32c47bb146b5e4b7236ef48b616edfd8d3f2187ccd22f2390"
+    },
+    {
+      "trackId": "3b568c70-e97b-84d3-a333-eb941bdedfed",
+      "blobId": "f9e86512-2246-8171-aa1d-acb007b9c0ed",
+      "ordinal": 6,
+      "originalName": "Audio only - Гульфия.m4a",
+      "mediaType": "audio/mp4",
+      "sizeBytes": 1826181,
+      "sha256": "5e38b0395edcae58c25726d2678624d350987c5450724de46d21435a9ce722da"
+    },
+    {
+      "trackId": "09cbc51b-f23a-8279-80d1-974eab1f7b43",
+      "blobId": "71c4b9a9-a296-834d-8086-34ffac7fb607",
+      "ordinal": 7,
+      "originalName": "Audio only - Andrey Simkin.m4a",
+      "mediaType": "audio/mp4",
+      "sizeBytes": 1809434,
+      "sha256": "6cdc3bbc93d902a43a4e34807bf75d735f37054b080e226ce3a2b35c4f5feb8f"
+    }
+  ],
+  "stateFingerprint": "2fc6959cb9ebf18945466b86ded371810bf88ce617e4c60092297f2e463d13bc"
+}
