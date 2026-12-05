@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 112,
-  "updatedAt": "2026-12-05T14:09:53.046Z",
+  "revision": 113,
+  "updatedAt": "2026-12-05T14:21:53.878Z",
   "entries": [
     {
       "id": "0e73ed40-2b50-53d7-8ae8-00b6f5bbc580",
@@ -22,7 +22,7 @@
       "title": "Zoom · 30.11.2026, 20:28 МСК",
       "recordedAt": "2026-11-30T17:28:34Z",
       "createdAt": "2026-12-02T21:46:33.087Z",
-      "updatedAt": "2026-12-05T14:09:52.774Z",
+      "updatedAt": "2026-12-05T14:21:53.628Z",
       "origin": "zoom_cloud",
       "lifecycle": "incoming",
       "sourceState": "available",
