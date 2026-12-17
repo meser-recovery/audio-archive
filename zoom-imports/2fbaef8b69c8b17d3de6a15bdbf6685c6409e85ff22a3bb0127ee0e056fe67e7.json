@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "2fbaef8b69c8b17d3de6a15bdbf6685c6409e85ff22a3bb0127ee0e056fe67e7",
+  "revision": 1,
+  "connectionId": "603c0548-ab43-46ff-8dfd-68a60f90c60d",
+  "connectionRevision": 1,
+  "occurrenceUuid": "j8RJ5f6cQ+GTblmJJyimbw==",
+  "recordedAt": "2026-12-14T17:15:43Z",
+  "title": "Zoom · 14.12.2026, 20:15 МСК",
+  "files": [
+    {
+      "id": "932d1fc9-2bc9-4458-a66c-e88a45fb28af",
+      "name": "Audio only - Ofek.m4a",
+      "sizeBytes": 27834005,
+      "startTime": "2026-12-14T18:30:13Z",
+      "endTime": "2026-12-14T19:22:08Z"
+    },
+    {
+      "id": "4494fa13-1e95-454b-8110-857ccf8a1481",
+      "name": "Audio only - AF.m4a",
+      "sizeBytes": 23453748,
+      "startTime": "2026-12-14T18:30:13Z",
+      "endTime": "2026-12-14T19:22:08Z"
+    },
+    {
+      "id": "31e5c757-382e-4ad5-95cd-b889ef1a8d22",
+      "name": "Audio only - Zhenya - ז'ניה.m4a",
+      "sizeBytes": 7307827,
+      "startTime": "2026-12-14T18:30:13Z",
+      "endTime": "2026-12-14T19:22:08Z"
+    },
+    {
+      "id": "1dd96232-10cf-4cc5-833b-406fda591fdc",
+      "name": "Audio only - Мирра.m4a",
+      "sizeBytes": 2804613,
+      "startTime": "2026-12-14T18:30:13Z",
+      "endTime": "2026-12-14T19:22:08Z"
+    },
+    {
+      "id": "fc247796-8fe0-4a73-a5bb-31767d0b734a",
+      "name": "Audio only - Vladislav Zh.m4a",
+      "sizeBytes": 2204623,
+      "startTime": "2026-12-14T18:30:13Z",
+      "endTime": "2026-12-14T19:22:08Z"
+    },
+    {
+      "id": "9ab2aa79-db17-4a81-a2df-1579b57c4364",
+      "name": "Audio only - Nata.m4a",
+      "sizeBytes": 1883450,
+      "startTime": "2026-12-14T18:30:13Z",
+      "endTime": "2026-12-14T19:22:08Z"
+    },
+    {
+      "id": "d25950e9-2ba9-496d-a2d6-f3285a659241",
+      "name": "Audio only - Максим.m4a",
+      "sizeBytes": 1833524,
+      "startTime": "2026-12-14T18:30:13Z",
+      "endTime": "2026-12-14T19:22:08Z"
+    },
+    {
+      "id": "a73bb24f-5589-4c0d-83c9-3f06cc267b57",
+      "name": "Audio only - Sasha 15_08_2025 meetings traveler.m4a",
+      "sizeBytes": 1812302,
+      "startTime": "2026-12-14T18:30:13Z",
+      "endTime": "2026-12-14T19:22:08Z"
+    },
+    {
+      "id": "5181dfb9-41d4-4f4e-adc0-32d8aa5f071c",
+      "name": "Audio only - Нина Ситник.m4a",
+      "sizeBytes": 1810305,
+      "startTime": "2026-12-14T18:30:13Z",
+      "endTime": "2026-12-14T19:22:08Z"
+    }
+  ],
+  "idempotencyKey": "zoom:2fbaef8b69c8b17d3de6a15bdbf6685c6409e85ff22a3bb0127ee0e056fe67e7",
+  "transactionId": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
+  "state": "reserved",
+  "plan": null
+}
