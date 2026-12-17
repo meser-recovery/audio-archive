@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "sessionId": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
   "workflow": "speaker",
-  "draftRevision": 22,
-  "sourceSessionRevision": 23,
-  "savedAt": "2026-12-17T15:40:37.242Z",
+  "draftRevision": 23,
+  "sourceSessionRevision": 24,
+  "savedAt": "2026-12-17T15:48:31.283Z",
   "payloadSchema": "speaker/v1",
   "payload": {
     "trackIds": [
       "e1cf3323-42ed-8c51-add8-cc385e649b88",
+      "3693a509-3260-890b-a841-3e75df5c5968",
       "f3c3a792-90b9-8a13-8234-d8a518f8187e",
       "e238822f-96df-863c-a1b1-157bb4952ed3",
-      "3693a509-3260-890b-a841-3e75df5c5968",
       "c3df7f01-82ba-8bcc-9c97-32e3291a39e5",
       "e91731ac-69ff-8f07-be9e-6a0527d61604",
       "fdb58040-edba-862a-a810-a11e4bc5ae65",
@@ -891,106 +891,64 @@
         "endSeconds": 2831.790031
       },
       {
-        "regionId": "dcd585e7-bfb9-467c-8a97-b32d66dbe4f8",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2341.685631,
-        "endSeconds": 2342.276381
+        "regionId": "969401f9-76f7-4117-a00d-ff8512fb0edd",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 2849.016697,
+        "endSeconds": 2859.701984
       },
       {
-        "regionId": "cf159046-f24e-4e77-ab15-84ad4c13885b",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2344.879371,
-        "endSeconds": 2346.356246
+        "regionId": "2603b172-9488-4fde-8a6e-3ac039467543",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 2869.745652,
+        "endSeconds": 2889.398552
       },
       {
-        "regionId": "d0af5455-edc5-4c22-b335-d1f5a23783d7",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2444.314463,
-        "endSeconds": 2445.559118
+        "regionId": "4586e031-d670-403e-8cd1-a6fd2a359df9",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 2896.544934,
+        "endSeconds": 2905.932849
       },
       {
-        "regionId": "bddd6379-a40e-4dac-afb7-821fa5d3f0d2",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2458.396434,
-        "endSeconds": 2458.874034
+        "regionId": "76184597-442c-4663-9369-fadd4054ee06",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 2910.395534,
+        "endSeconds": 2917.429364
       },
       {
-        "regionId": "e8212bab-c131-4de3-aa8f-051972b09778",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2479.18286,
-        "endSeconds": 2480.298353
+        "regionId": "4de4b263-d7db-4768-9eb2-77fdb70143e9",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 2921.395358,
+        "endSeconds": 2995.913959
       },
       {
-        "regionId": "995f1e3d-f83e-4bac-a1cf-48a83b6b4e34",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2528.976734,
-        "endSeconds": 2529.453334
+        "regionId": "f4f90baa-490e-4d16-83d5-dfbfbfbeeb1b",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 3002.436844,
+        "endSeconds": 3004.414487
       },
       {
-        "regionId": "28b4b95e-fdc1-476b-8fff-c1ee43bfbc03",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2538.599518,
-        "endSeconds": 2539.234986
+        "regionId": "2f28eeab-47e9-487a-a02d-817b32258309",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 3017.430963,
+        "endSeconds": 3040.317064
       },
       {
-        "regionId": "81d198e4-e153-423d-af73-0e96bb5ad4f6",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2577.340307,
-        "endSeconds": 2577.930383
+        "regionId": "5d29e2f9-957c-45d9-aff4-38823440516b",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 3042.713883,
+        "endSeconds": 3052.812911
       },
       {
-        "regionId": "e7e0b30d-2e3e-47fb-bbce-022a6afd054a",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2624.047125,
-        "endSeconds": 2630.76492
+        "regionId": "9addab65-cc81-45a0-a047-32b14ed853e1",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 3057.313093,
+        "endSeconds": 3073.514242
       },
       {
-        "regionId": "7f380ca5-1fdb-4dc5-8ec0-c77dbf8faa70",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2670.186564,
-        "endSeconds": 2675.905766
-      },
-      {
-        "regionId": "e776832f-a19e-45ac-8488-6a0d143acb8b",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2695.718806,
-        "endSeconds": 2696.944349
-      },
-      {
-        "regionId": "5e149daf-1b06-437b-a527-a265f2a597bb",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2731.75761,
-        "endSeconds": 2732.669393
-      },
-      {
-        "regionId": "2fcf6d2a-30b3-436e-9e89-a89ccbac6705",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2754.566639,
-        "endSeconds": 2763.337117
-      },
-      {
-        "regionId": "26734cbc-857a-480b-a950-288861d0cd80",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2831.24313,
-        "endSeconds": 2832.19833
-      },
-      {
-        "regionId": "1473e540-ed35-48d2-9de9-bb7402343d0f",
-        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
-        "startSeconds": 2837.75586,
-        "endSeconds": 2849.319575
-      },
-      {
-        "regionId": "ada33dcc-a7f7-4bdf-83c4-decf1aca03bb",
-        "trackId": "e238822f-96df-863c-a1b1-157bb4952ed3",
-        "startSeconds": 2445.443336,
-        "endSeconds": 2450.262757
-      },
-      {
-        "regionId": "ce2d53c5-e263-42da-b1ca-48c098ac4247",
-        "trackId": "e238822f-96df-863c-a1b1-157bb4952ed3",
-        "startSeconds": 2502.050463,
-        "endSeconds": 2507.125955
+        "regionId": "b636d710-5cf0-4617-9b64-5a8397f8f0e3",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 3079.916243,
+        "endSeconds": 3108.202922
       },
       {
         "regionId": "400d489a-fa0b-43f3-a77b-11975c55ce75",
@@ -1731,6 +1689,150 @@
         "endSeconds": 2443.706609
       },
       {
+        "regionId": "dcd585e7-bfb9-467c-8a97-b32d66dbe4f8",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2341.685631,
+        "endSeconds": 2342.276381
+      },
+      {
+        "regionId": "cf159046-f24e-4e77-ab15-84ad4c13885b",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2344.879371,
+        "endSeconds": 2346.356246
+      },
+      {
+        "regionId": "d0af5455-edc5-4c22-b335-d1f5a23783d7",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2444.314463,
+        "endSeconds": 2445.559118
+      },
+      {
+        "regionId": "bddd6379-a40e-4dac-afb7-821fa5d3f0d2",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2458.396434,
+        "endSeconds": 2458.874034
+      },
+      {
+        "regionId": "e8212bab-c131-4de3-aa8f-051972b09778",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2479.18286,
+        "endSeconds": 2480.298353
+      },
+      {
+        "regionId": "995f1e3d-f83e-4bac-a1cf-48a83b6b4e34",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2528.976734,
+        "endSeconds": 2529.453334
+      },
+      {
+        "regionId": "28b4b95e-fdc1-476b-8fff-c1ee43bfbc03",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2538.599518,
+        "endSeconds": 2539.234986
+      },
+      {
+        "regionId": "81d198e4-e153-423d-af73-0e96bb5ad4f6",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2577.340307,
+        "endSeconds": 2577.930383
+      },
+      {
+        "regionId": "e7e0b30d-2e3e-47fb-bbce-022a6afd054a",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2624.047125,
+        "endSeconds": 2630.76492
+      },
+      {
+        "regionId": "7f380ca5-1fdb-4dc5-8ec0-c77dbf8faa70",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2670.186564,
+        "endSeconds": 2675.905766
+      },
+      {
+        "regionId": "e776832f-a19e-45ac-8488-6a0d143acb8b",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2695.718806,
+        "endSeconds": 2696.944349
+      },
+      {
+        "regionId": "5e149daf-1b06-437b-a527-a265f2a597bb",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2731.75761,
+        "endSeconds": 2732.669393
+      },
+      {
+        "regionId": "2fcf6d2a-30b3-436e-9e89-a89ccbac6705",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2754.566639,
+        "endSeconds": 2763.337117
+      },
+      {
+        "regionId": "26734cbc-857a-480b-a950-288861d0cd80",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2831.24313,
+        "endSeconds": 2832.19833
+      },
+      {
+        "regionId": "1473e540-ed35-48d2-9de9-bb7402343d0f",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2837.75586,
+        "endSeconds": 2849.319575
+      },
+      {
+        "regionId": "c7baf767-bc1c-4445-84dd-6f0e4cfc4789",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2858.397386,
+        "endSeconds": 2871.360546
+      },
+      {
+        "regionId": "689566bf-c1fb-46a9-8708-c56f9ccd03d2",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2887.842256,
+        "endSeconds": 2897.489028
+      },
+      {
+        "regionId": "0f603631-e480-4046-ac93-0d296eb2e29f",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2967.110056,
+        "endSeconds": 2971.127793
+      },
+      {
+        "regionId": "a8cb34ff-6b89-4420-a31a-623298b1ff22",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 2991.477526,
+        "endSeconds": 3002.585129
+      },
+      {
+        "regionId": "c91d185a-3568-47eb-8920-d90a521310c9",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 3005.517803,
+        "endSeconds": 3019.236401
+      },
+      {
+        "regionId": "57d68bdc-ad85-4ab3-9638-464f01edbfed",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 3049.681018,
+        "endSeconds": 3058.306997
+      },
+      {
+        "regionId": "5712ac1a-3696-49d4-8c45-32c1d0dd89c1",
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "startSeconds": 3072.267704,
+        "endSeconds": 3081.995152
+      },
+      {
+        "regionId": "ada33dcc-a7f7-4bdf-83c4-decf1aca03bb",
+        "trackId": "e238822f-96df-863c-a1b1-157bb4952ed3",
+        "startSeconds": 2445.443336,
+        "endSeconds": 2450.262757
+      },
+      {
+        "regionId": "ce2d53c5-e263-42da-b1ca-48c098ac4247",
+        "trackId": "e238822f-96df-863c-a1b1-157bb4952ed3",
+        "startSeconds": 2502.050463,
+        "endSeconds": 2507.125955
+      },
+      {
         "regionId": "01f97ccc-e39a-44f8-9a86-5d7c49d9a84b",
         "trackId": "c3df7f01-82ba-8bcc-9c97-32e3291a39e5",
         "startSeconds": 2748.936633,
@@ -1757,6 +1859,12 @@
         "compression": "off"
       },
       {
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
         "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
         "enhancement": "off",
         "leveling": "off",
@@ -1764,12 +1872,6 @@
       },
       {
         "trackId": "e238822f-96df-863c-a1b1-157bb4952ed3",
-        "enhancement": "off",
-        "leveling": "off",
-        "compression": "off"
-      },
-      {
-        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
         "enhancement": "off",
         "leveling": "off",
         "compression": "off"
