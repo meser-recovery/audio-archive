@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
+  "workflow": "speaker",
+  "draftRevision": 1,
+  "sourceSessionRevision": 2,
+  "savedAt": "2026-12-17T06:46:24.400Z",
+  "payloadSchema": "speaker/v1",
+  "payload": {
+    "trackIds": [
+      "e1cf3323-42ed-8c51-add8-cc385e649b88",
+      "3693a509-3260-890b-a841-3e75df5c5968",
+      "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+      "e238822f-96df-863c-a1b1-157bb4952ed3",
+      "c3df7f01-82ba-8bcc-9c97-32e3291a39e5",
+      "e91731ac-69ff-8f07-be9e-6a0527d61604",
+      "fdb58040-edba-862a-a810-a11e4bc5ae65",
+      "f1a5779d-58bc-8b54-870d-cb2fc4a2a5b1",
+      "fd6295e8-b3cc-85a7-adb5-f44a3f28a7b1"
+    ],
+    "excludedTrackIds": [],
+    "globalCuts": [
+      {
+        "regionId": "a6131928-a16d-4f98-bf18-9a7a4fa2da87",
+        "startSeconds": 0,
+        "endSeconds": 5.167625
+      }
+    ],
+    "trackSilenceRegions": [
+      {
+        "regionId": "c426166a-f1e4-45fd-bbc1-c09c70025986",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 6.411421,
+        "endSeconds": 6.729821
+      },
+      {
+        "regionId": "c35c5cd2-1972-486b-838a-b39b65ef2d91",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 28.280611,
+        "endSeconds": 37.826439
+      },
+      {
+        "regionId": "26820ecd-e922-4e4f-ac05-944ad6c3eaa2",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 60.771594,
+        "endSeconds": 70.548434
+      },
+      {
+        "regionId": "2075d735-b2f6-43e9-bffb-07072c0de507",
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "startSeconds": 85.492806,
+        "endSeconds": 111.559384
+      },
+      {
+        "regionId": "400d489a-fa0b-43f3-a77b-11975c55ce75",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 21.975207,
+        "endSeconds": 22.756053
+      },
+      {
+        "regionId": "06fc16d2-5f56-4aac-a9cb-bb62a8527712",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 38.121815,
+        "endSeconds": 38.287963
+      },
+      {
+        "regionId": "72e1a9e0-d937-4364-8d43-68f183b200ab",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 68.222357,
+        "endSeconds": 68.997716
+      },
+      {
+        "regionId": "a8023120-6dba-47e0-9248-4810523d072f",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 108.914938,
+        "endSeconds": 115.177726
+      },
+      {
+        "regionId": "4974e303-a730-4c10-a06c-6f539f1dadfe",
+        "trackId": "e91731ac-69ff-8f07-be9e-6a0527d61604",
+        "startSeconds": 15.003377,
+        "endSeconds": 15.616897
+      }
+    ],
+    "trackProcessing": [
+      {
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "e238822f-96df-863c-a1b1-157bb4952ed3",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "c3df7f01-82ba-8bcc-9c97-32e3291a39e5",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "e91731ac-69ff-8f07-be9e-6a0527d61604",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "fdb58040-edba-862a-a810-a11e4bc5ae65",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "f1a5779d-58bc-8b54-870d-cb2fc4a2a5b1",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "fd6295e8-b3cc-85a7-adb5-f44a3f28a7b1",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      }
+    ]
+  }
+}
