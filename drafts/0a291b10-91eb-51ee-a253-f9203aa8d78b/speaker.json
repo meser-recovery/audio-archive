@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sessionId": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
   "workflow": "speaker",
-  "draftRevision": 11,
-  "sourceSessionRevision": 12,
-  "savedAt": "2026-12-17T08:04:24.570Z",
+  "draftRevision": 12,
+  "sourceSessionRevision": 13,
+  "savedAt": "2026-12-17T08:09:54.854Z",
   "payloadSchema": "speaker/v1",
   "payload": {
     "trackIds": [
@@ -561,10 +561,106 @@
         "endSeconds": 747.827957
       },
       {
+        "regionId": "6e639ca4-10ce-4d37-b78e-d3b874de67a6",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 765.065941,
+        "endSeconds": 765.715129
+      },
+      {
+        "regionId": "5fe0a740-f0a9-43ba-998a-aad36ea57a81",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 792.11224,
+        "endSeconds": 793.136822
+      },
+      {
         "regionId": "6d1faabc-688f-449a-a97f-865c5209c693",
         "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
         "startSeconds": 840.99507,
         "endSeconds": 852.002265
+      },
+      {
+        "regionId": "0dd08771-f1d6-4a0f-bf63-58a9d8a1b7a0",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 861.137648,
+        "endSeconds": 862.254533
+      },
+      {
+        "regionId": "9f29c077-fe1f-444e-a613-45bbbe7064a7",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 911.628283,
+        "endSeconds": 912.597482
+      },
+      {
+        "regionId": "8eb58238-2415-424f-9678-e466daf35807",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 921.440267,
+        "endSeconds": 922.400234
+      },
+      {
+        "regionId": "be37dae8-fb4a-40e7-895f-105103401e98",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 959.709769,
+        "endSeconds": 960.706658
+      },
+      {
+        "regionId": "a20836db-5666-42a6-9661-68dc0b4f87bf",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 979.906023,
+        "endSeconds": 991.092317
+      },
+      {
+        "regionId": "4ae685ad-b07f-40d8-bbd3-8c9cf2278a02",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 1009.305014,
+        "endSeconds": 1015.240202
+      },
+      {
+        "regionId": "e783d208-bb26-414f-9b62-d909432aa36b",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 1032.842696,
+        "endSeconds": 1033.811895
+      },
+      {
+        "regionId": "94c3e7b4-1bea-454a-b450-8a7ba91b98ef",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 1068.724623,
+        "endSeconds": 1077.480628
+      },
+      {
+        "regionId": "40fdd409-424b-4fb0-a50b-f9987d602283",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 1082.308662,
+        "endSeconds": 1083.310587
+      },
+      {
+        "regionId": "ebdc6926-b230-4b82-a47c-dde55223ac0f",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 1096.447919,
+        "endSeconds": 1097.710525
+      },
+      {
+        "regionId": "3dec90e6-4d0b-4bf5-a9ef-a206d64f7725",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 1113.119096,
+        "endSeconds": 1113.642917
+      },
+      {
+        "regionId": "fec7955f-48c2-4b35-ab6d-d2a9601232fa",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 1126.674816,
+        "endSeconds": 1138.724239
+      },
+      {
+        "regionId": "6716ae4e-4660-467d-b79b-7afd8eaa2898",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 1157.456901,
+        "endSeconds": 1158.585774
+      },
+      {
+        "regionId": "dafae462-79fd-4bff-8dce-ee22cc00ec81",
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "startSeconds": 1180.522664,
+        "endSeconds": 1181.544473
       },
       {
         "regionId": "4974e303-a730-4c10-a06c-6f539f1dadfe",
