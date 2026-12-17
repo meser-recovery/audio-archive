@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 141,
-  "updatedAt": "2026-12-17T10:54:09.102Z",
+  "revision": 142,
+  "updatedAt": "2026-12-17T11:12:51.938Z",
   "entries": [
     {
       "id": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
       "title": "Zoom · 14.12.2026, 20:15 МСК",
       "recordedAt": "2026-12-14T17:15:43Z",
       "createdAt": "2026-12-17T06:35:11.883Z",
-      "updatedAt": "2026-12-17T10:54:08.848Z",
+      "updatedAt": "2026-12-17T11:12:51.661Z",
       "origin": "zoom_cloud",
       "lifecycle": "incoming",
       "sourceState": "available",
