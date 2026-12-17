@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sessionId": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
   "workflow": "speaker",
-  "draftRevision": 10,
-  "sourceSessionRevision": 11,
-  "savedAt": "2026-12-17T08:02:04.577Z",
+  "draftRevision": 11,
+  "sourceSessionRevision": 12,
+  "savedAt": "2026-12-17T08:04:24.570Z",
   "payloadSchema": "speaker/v1",
   "payload": {
     "trackIds": [
@@ -557,8 +557,8 @@
       {
         "regionId": "63951359-1ec4-4438-b798-e1809985c72e",
         "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
-        "startSeconds": 747.45482,
-        "endSeconds": 747.704124
+        "startSeconds": 747.368512,
+        "endSeconds": 747.827957
       },
       {
         "regionId": "6d1faabc-688f-449a-a97f-865c5209c693",
