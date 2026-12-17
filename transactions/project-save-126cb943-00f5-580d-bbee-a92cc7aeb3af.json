@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "speaker_project_save",
+  "transactionId": "126cb943-00f5-580d-bbee-a92cc7aeb3af",
+  "idempotencyHash": "83d71cc47dda37e9a32a722ec27e5a7fd598c7e3770dee7297916cbd343c5922",
+  "requestFingerprint": "205d24c9d270ba1c2b66da21477d3a5d097add9d27bdd9cfef6e2149adde0d3d",
+  "revision": 1,
+  "state": "complete",
+  "sessionId": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
+  "workflow": "speaker",
+  "expectedSourceSessionRevision": 10,
+  "expectedDraftRevision": 9,
+  "savedSourceSessionRevision": 11,
+  "savedDraftRevision": 10,
+  "stateFingerprint": "9d146fe0429aad35417e4401b92dd6d7b10e59abb6f1a7db0bd96ec6cb884c5a",
+  "createdAt": "2026-12-17T08:02:04.577Z",
+  "updatedAt": "2026-12-17T08:02:04.577Z"
+}
