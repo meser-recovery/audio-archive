@@ -3,8 +3,8 @@
   "kind": "ingestion",
   "transactionId": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
   "idempotencyHash": "0a291b1091ebe1ee2253f9203aa8d78b89c2c062536571af23948d047401b660",
-  "revision": 12,
-  "state": "uploading",
+  "revision": 13,
+  "state": "staged",
   "sessionId": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
   "releaseId": 485934212,
   "releaseTag": "audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b",
@@ -283,8 +283,244 @@
       "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-ebd82f24-98c1-82f5-8af3-9f1123e4ebb2-part-0001.bin"
     }
   ],
-  "stagedManifest": null,
+  "stagedManifest": {
+    "schemaVersion": 1,
+    "revision": 1,
+    "id": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
+    "title": "Zoom · 14.12.2026, 20:15 МСК",
+    "recordedAt": "2026-12-14T17:15:43Z",
+    "createdAt": "2026-12-17T06:35:11.883Z",
+    "updatedAt": "2026-12-17T06:38:02.113Z",
+    "origin": {
+      "kind": "zoom_cloud",
+      "externalId": "2fbaef8b69c8b17d3de6a15bdbf6685c6409e85ff22a3bb0127ee0e056fe67e7"
+    },
+    "storage": {
+      "releaseId": 485934212,
+      "tag": "audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b"
+    },
+    "lifecycle": {
+      "state": "incoming"
+    },
+    "sourceState": "available",
+    "sourceTracks": [
+      {
+        "trackId": "e1cf3323-42ed-8c51-add8-cc385e649b88",
+        "blobId": "3a47cc96-a339-8205-8597-ab3ef1411606",
+        "ordinal": 1,
+        "originalName": "Audio only - Ofek.m4a",
+        "mediaType": "audio/mp4",
+        "sizeBytes": 27834005,
+        "sha256": "5513fcee75c19ead75bf678fc4a414616f28da9a021fc5d7a338d15928b092d3",
+        "parts": [
+          {
+            "partNumber": 1,
+            "sizeBytes": 16777216,
+            "sha256": "66ba47bf5c446846b40561b46eb274a6e54d4c4ed65366930322707fbf76a23a",
+            "assetName": "blob-3a47cc96-a339-8205-8597-ab3ef1411606-part-0001.bin",
+            "assetId": 894402654,
+            "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-3a47cc96-a339-8205-8597-ab3ef1411606-part-0001.bin"
+          },
+          {
+            "partNumber": 2,
+            "sizeBytes": 11056789,
+            "sha256": "5651132c2e6dbd500402042c8a3fc8d9173da834da45c558e3bef359bb683af6",
+            "assetName": "blob-3a47cc96-a339-8205-8597-ab3ef1411606-part-0002.bin",
+            "assetId": 894403630,
+            "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-3a47cc96-a339-8205-8597-ab3ef1411606-part-0002.bin"
+          }
+        ]
+      },
+      {
+        "trackId": "3693a509-3260-890b-a841-3e75df5c5968",
+        "blobId": "6599505a-076a-802a-9d5f-a947ccddc401",
+        "ordinal": 2,
+        "originalName": "Audio only - AF.m4a",
+        "mediaType": "audio/mp4",
+        "sizeBytes": 23453748,
+        "sha256": "bb152cb434c2edc9f1cd1cadc6460552b6e2f9d56636f82e80bfadf7de09144f",
+        "parts": [
+          {
+            "partNumber": 1,
+            "sizeBytes": 16777216,
+            "sha256": "d628b773fa8d90334688a718559cecbac95f8b866041171977dd25b8eeee3fd2",
+            "assetName": "blob-6599505a-076a-802a-9d5f-a947ccddc401-part-0001.bin",
+            "assetId": 894404745,
+            "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-6599505a-076a-802a-9d5f-a947ccddc401-part-0001.bin"
+          },
+          {
+            "partNumber": 2,
+            "sizeBytes": 6676532,
+            "sha256": "1e6c23541a5162ccc6415de2cc47a51897f1699bec11ff5937c900eaa1a21bdf",
+            "assetName": "blob-6599505a-076a-802a-9d5f-a947ccddc401-part-0002.bin",
+            "assetId": 894405742,
+            "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-6599505a-076a-802a-9d5f-a947ccddc401-part-0002.bin"
+          }
+        ]
+      },
+      {
+        "trackId": "f3c3a792-90b9-8a13-8234-d8a518f8187e",
+        "blobId": "1a2f5c3d-e951-899d-b065-9c473508e876",
+        "ordinal": 3,
+        "originalName": "Audio only - Zhenya - ז'ניה.m4a",
+        "mediaType": "audio/mp4",
+        "sizeBytes": 7307827,
+        "sha256": "adc841bb57f401c4cdf812c087c29c9f4534ae609faa9808bfad88638746e56d",
+        "parts": [
+          {
+            "partNumber": 1,
+            "sizeBytes": 7307827,
+            "sha256": "adc841bb57f401c4cdf812c087c29c9f4534ae609faa9808bfad88638746e56d",
+            "assetName": "blob-1a2f5c3d-e951-899d-b065-9c473508e876-part-0001.bin",
+            "assetId": 894406535,
+            "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-1a2f5c3d-e951-899d-b065-9c473508e876-part-0001.bin"
+          }
+        ]
+      },
+      {
+        "trackId": "e238822f-96df-863c-a1b1-157bb4952ed3",
+        "blobId": "ebd82f24-98c1-82f5-8af3-9f1123e4ebb2",
+        "ordinal": 4,
+        "originalName": "Audio only - Мирра.m4a",
+        "mediaType": "audio/mp4",
+        "sizeBytes": 2804613,
+        "sha256": "d20cf3717d8da34344d5aa19da7fec52587db594d75fc40e37b83195d4a910dd",
+        "parts": [
+          {
+            "partNumber": 1,
+            "sizeBytes": 2804613,
+            "sha256": "d20cf3717d8da34344d5aa19da7fec52587db594d75fc40e37b83195d4a910dd",
+            "assetName": "blob-ebd82f24-98c1-82f5-8af3-9f1123e4ebb2-part-0001.bin",
+            "assetId": 894407304,
+            "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-ebd82f24-98c1-82f5-8af3-9f1123e4ebb2-part-0001.bin"
+          }
+        ]
+      },
+      {
+        "trackId": "c3df7f01-82ba-8bcc-9c97-32e3291a39e5",
+        "blobId": "71946391-f81c-8576-8c69-84053daed2f3",
+        "ordinal": 5,
+        "originalName": "Audio only - Vladislav Zh.m4a",
+        "mediaType": "audio/mp4",
+        "sizeBytes": 2204623,
+        "sha256": "f1161a09488dcef91fd6fa3e3361f74079c3fc86138edd906ee7ad623e190c91",
+        "parts": [
+          {
+            "partNumber": 1,
+            "sizeBytes": 2204623,
+            "sha256": "f1161a09488dcef91fd6fa3e3361f74079c3fc86138edd906ee7ad623e190c91",
+            "assetName": "blob-71946391-f81c-8576-8c69-84053daed2f3-part-0001.bin",
+            "assetId": 894408015,
+            "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-71946391-f81c-8576-8c69-84053daed2f3-part-0001.bin"
+          }
+        ]
+      },
+      {
+        "trackId": "e91731ac-69ff-8f07-be9e-6a0527d61604",
+        "blobId": "d0c69e3a-968f-88ce-8a03-646a9a700d6f",
+        "ordinal": 6,
+        "originalName": "Audio only - Nata.m4a",
+        "mediaType": "audio/mp4",
+        "sizeBytes": 1883450,
+        "sha256": "b039c0332097948738d06e35d83ba95d90e3b38a1a2cc6781f9e67530abdee73",
+        "parts": [
+          {
+            "partNumber": 1,
+            "sizeBytes": 1883450,
+            "sha256": "b039c0332097948738d06e35d83ba95d90e3b38a1a2cc6781f9e67530abdee73",
+            "assetName": "blob-d0c69e3a-968f-88ce-8a03-646a9a700d6f-part-0001.bin",
+            "assetId": 894408630,
+            "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-d0c69e3a-968f-88ce-8a03-646a9a700d6f-part-0001.bin"
+          }
+        ]
+      },
+      {
+        "trackId": "fdb58040-edba-862a-a810-a11e4bc5ae65",
+        "blobId": "37c2fb33-a8d1-890e-b8ea-f22d44072ed5",
+        "ordinal": 7,
+        "originalName": "Audio only - Максим.m4a",
+        "mediaType": "audio/mp4",
+        "sizeBytes": 1833524,
+        "sha256": "8ea34792c656aa34b950f972f212ef4335c6ffb1bd03a501896b654a45de1a0d",
+        "parts": [
+          {
+            "partNumber": 1,
+            "sizeBytes": 1833524,
+            "sha256": "8ea34792c656aa34b950f972f212ef4335c6ffb1bd03a501896b654a45de1a0d",
+            "assetName": "blob-37c2fb33-a8d1-890e-b8ea-f22d44072ed5-part-0001.bin",
+            "assetId": 894409322,
+            "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-37c2fb33-a8d1-890e-b8ea-f22d44072ed5-part-0001.bin"
+          }
+        ]
+      },
+      {
+        "trackId": "f1a5779d-58bc-8b54-870d-cb2fc4a2a5b1",
+        "blobId": "c3d50ab9-332c-8e25-a84b-1a22b72faa17",
+        "ordinal": 8,
+        "originalName": "Audio only - Sasha 15_08_2025 meetings traveler.m4a",
+        "mediaType": "audio/mp4",
+        "sizeBytes": 1812302,
+        "sha256": "b15daa007834cf9b3deb84322aca5a72ecc81acbccd47996e0a6fa8539f58d12",
+        "parts": [
+          {
+            "partNumber": 1,
+            "sizeBytes": 1812302,
+            "sha256": "b15daa007834cf9b3deb84322aca5a72ecc81acbccd47996e0a6fa8539f58d12",
+            "assetName": "blob-c3d50ab9-332c-8e25-a84b-1a22b72faa17-part-0001.bin",
+            "assetId": 894410134,
+            "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-c3d50ab9-332c-8e25-a84b-1a22b72faa17-part-0001.bin"
+          }
+        ]
+      },
+      {
+        "trackId": "fd6295e8-b3cc-85a7-adb5-f44a3f28a7b1",
+        "blobId": "78593b6a-0084-850c-8947-919276f22214",
+        "ordinal": 9,
+        "originalName": "Audio only - Нина Ситник.m4a",
+        "mediaType": "audio/mp4",
+        "sizeBytes": 1810305,
+        "sha256": "b03c1da0369b93b07e408331a77c96ee53a48ad17a659d3baf303e171db06bc6",
+        "parts": [
+          {
+            "partNumber": 1,
+            "sizeBytes": 1810305,
+            "sha256": "b03c1da0369b93b07e408331a77c96ee53a48ad17a659d3baf303e171db06bc6",
+            "assetName": "blob-78593b6a-0084-850c-8947-919276f22214-part-0001.bin",
+            "assetId": 894410822,
+            "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-78593b6a-0084-850c-8947-919276f22214-part-0001.bin"
+          }
+        ]
+      }
+    ],
+    "deletedSources": null,
+    "workflows": {
+      "announcement": {
+        "workflow": "announcement",
+        "status": "new",
+        "currentDraft": null,
+        "outputs": [],
+        "deletedVersions": [],
+        "nextVersion": 1
+      },
+      "speaker": {
+        "workflow": "speaker",
+        "status": "new",
+        "currentDraft": null,
+        "outputs": [],
+        "deletedVersions": [],
+        "nextVersion": 1
+      }
+    },
+    "relations": {
+      "supersedesSessionId": null,
+      "supersededBySessionId": null
+    },
+    "transaction": {
+      "state": "finalized",
+      "id": "0a291b10-91eb-51ee-a253-f9203aa8d78b"
+    }
+  },
   "createdAt": "2026-12-17T06:35:11.883Z",
-  "updatedAt": "2026-12-17T06:37:45.023Z",
+  "updatedAt": "2026-12-17T06:38:02.112Z",
   "zoomImportId": "2fbaef8b69c8b17d3de6a15bdbf6685c6409e85ff22a3bb0127ee0e056fe67e7"
 }
