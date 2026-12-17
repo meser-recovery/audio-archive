@@ -3,7 +3,7 @@
   "kind": "ingestion",
   "transactionId": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
   "idempotencyHash": "0a291b1091ebe1ee2253f9203aa8d78b89c2c062536571af23948d047401b660",
-  "revision": 10,
+  "revision": 11,
   "state": "uploading",
   "sessionId": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
   "releaseId": 485934212,
@@ -247,6 +247,15 @@
       "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-71946391-f81c-8576-8c69-84053daed2f3-part-0001.bin"
     },
     {
+      "blobId": "c3d50ab9-332c-8e25-a84b-1a22b72faa17",
+      "partNumber": 1,
+      "assetName": "blob-c3d50ab9-332c-8e25-a84b-1a22b72faa17-part-0001.bin",
+      "sizeBytes": 1812302,
+      "sha256": "b15daa007834cf9b3deb84322aca5a72ecc81acbccd47996e0a6fa8539f58d12",
+      "assetId": 894410134,
+      "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-0a291b10-91eb-51ee-a253-f9203aa8d78b/blob-c3d50ab9-332c-8e25-a84b-1a22b72faa17-part-0001.bin"
+    },
+    {
       "blobId": "d0c69e3a-968f-88ce-8a03-646a9a700d6f",
       "partNumber": 1,
       "assetName": "blob-d0c69e3a-968f-88ce-8a03-646a9a700d6f-part-0001.bin",
@@ -267,6 +276,6 @@
   ],
   "stagedManifest": null,
   "createdAt": "2026-12-17T06:35:11.883Z",
-  "updatedAt": "2026-12-17T06:37:23.028Z",
+  "updatedAt": "2026-12-17T06:37:33.940Z",
   "zoomImportId": "2fbaef8b69c8b17d3de6a15bdbf6685c6409e85ff22a3bb0127ee0e056fe67e7"
 }
