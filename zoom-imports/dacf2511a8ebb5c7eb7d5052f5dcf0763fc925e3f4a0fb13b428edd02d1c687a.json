@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "id": "dacf2511a8ebb5c7eb7d5052f5dcf0763fc925e3f4a0fb13b428edd02d1c687a",
+  "revision": 1,
+  "connectionId": "603c0548-ab43-46ff-8dfd-68a60f90c60d",
+  "connectionRevision": 1,
+  "occurrenceUuid": "0/3sI0DCTrGMvNAhLJw3gg==",
+  "recordedAt": "2026-12-21T17:36:04Z",
+  "title": "Zoom · 21.12.2026, 20:36 МСК",
+  "files": [
+    {
+      "id": "80d6c41b-a34c-4d87-b4d3-f95fdfc5cb14",
+      "name": "Audio only - Yoel G.m4a",
+      "sizeBytes": 32781357,
+      "startTime": "2026-12-21T18:25:06Z",
+      "endTime": "2026-12-21T19:29:01Z"
+    },
+    {
+      "id": "2f28c396-fbfc-48ec-9177-4d28af4f7892",
+      "name": "Audio only - Zhenya - ז'ניה.m4a",
+      "sizeBytes": 22302362,
+      "startTime": "2026-12-21T18:25:06Z",
+      "endTime": "2026-12-21T19:29:01Z"
+    },
+    {
+      "id": "0a349f01-e2f5-4221-a8bb-d8b02c33789f",
+      "name": "Audio only - AF.m4a",
+      "sizeBytes": 15722063,
+      "startTime": "2026-12-21T18:25:06Z",
+      "endTime": "2026-12-21T19:29:01Z"
+    },
+    {
+      "id": "9fc3ed2f-6737-4afd-8d3f-cc65a68f61e3",
+      "name": "Audio only - Nata.m4a",
+      "sizeBytes": 2360749,
+      "startTime": "2026-12-21T18:25:06Z",
+      "endTime": "2026-12-21T19:29:01Z"
+    },
+    {
+      "id": "535f912a-4ebe-4967-93f8-fe9c70b8a614",
+      "name": "Audio only - Den.m4a",
+      "sizeBytes": 2267049,
+      "startTime": "2026-12-21T18:25:06Z",
+      "endTime": "2026-12-21T19:29:01Z"
+    },
+    {
+      "id": "5e549ee9-d367-4890-9906-dc54a9974c43",
+      "name": "Audio only - Sasha 15_08_2025 meetings traveler.m4a",
+      "sizeBytes": 2258628,
+      "startTime": "2026-12-21T18:25:06Z",
+      "endTime": "2026-12-21T19:29:01Z"
+    },
+    {
+      "id": "bc6e0539-fc3a-49aa-a8ee-8d3b452e4b85",
+      "name": "Audio only - Danik* гр Мэсэр.m4a",
+      "sizeBytes": 2223680,
+      "startTime": "2026-12-21T18:25:06Z",
+      "endTime": "2026-12-21T19:29:01Z"
+    },
+    {
+      "id": "33593a68-6f19-4c04-b72d-322ae89c65d1",
+      "name": "Audio only - Станислав я.m4a",
+      "sizeBytes": 2201883,
+      "startTime": "2026-12-21T18:25:06Z",
+      "endTime": "2026-12-21T19:29:01Z"
+    }
+  ],
+  "idempotencyKey": "zoom:dacf2511a8ebb5c7eb7d5052f5dcf0763fc925e3f4a0fb13b428edd02d1c687a",
+  "transactionId": "d064df3b-e699-52cf-8a05-b824b6c3c959",
+  "state": "reserved",
+  "plan": null
+}
