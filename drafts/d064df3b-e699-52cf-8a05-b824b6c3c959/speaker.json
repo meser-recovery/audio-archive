@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sessionId": "d064df3b-e699-52cf-8a05-b824b6c3c959",
   "workflow": "speaker",
-  "draftRevision": 3,
-  "sourceSessionRevision": 4,
-  "savedAt": "2026-12-23T07:36:48.635Z",
+  "draftRevision": 4,
+  "sourceSessionRevision": 5,
+  "savedAt": "2026-12-23T07:40:31.652Z",
   "payloadSchema": "speaker/v1",
   "payload": {
     "trackIds": [
@@ -377,6 +377,12 @@
         "endSeconds": 1355.528307
       },
       {
+        "regionId": "da2f3367-521f-424e-a94f-7edabd4ad6cf",
+        "trackId": "03912fbb-10db-8c49-8572-46e71a47d2fe",
+        "startSeconds": 1364.639344,
+        "endSeconds": 1372.962612
+      },
+      {
         "regionId": "4cd82a42-574a-4cdd-a384-e02d0d25c55a",
         "trackId": "c3e5dda5-1998-877c-a7c7-7dda41444823",
         "startSeconds": 26.509662,
@@ -705,6 +711,18 @@
         "trackId": "c3e5dda5-1998-877c-a7c7-7dda41444823",
         "startSeconds": 1337.785736,
         "endSeconds": 1346.34877
+      },
+      {
+        "regionId": "4fb20023-64a1-4801-88c2-12b3ce616aa3",
+        "trackId": "c3e5dda5-1998-877c-a7c7-7dda41444823",
+        "startSeconds": 1354.946038,
+        "endSeconds": 1365.050421
+      },
+      {
+        "regionId": "17ddb341-6c0f-4af2-9714-a626fd8e12bb",
+        "trackId": "c3e5dda5-1998-877c-a7c7-7dda41444823",
+        "startSeconds": 1372.620124,
+        "endSeconds": 1379.367797
       }
     ],
     "trackProcessing": [
