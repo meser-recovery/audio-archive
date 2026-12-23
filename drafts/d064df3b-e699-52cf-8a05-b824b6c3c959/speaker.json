@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sessionId": "d064df3b-e699-52cf-8a05-b824b6c3c959",
   "workflow": "speaker",
-  "draftRevision": 6,
-  "sourceSessionRevision": 7,
-  "savedAt": "2026-12-23T07:54:18.017Z",
+  "draftRevision": 7,
+  "sourceSessionRevision": 8,
+  "savedAt": "2026-12-23T07:57:46.371Z",
   "payloadSchema": "speaker/v1",
   "payload": {
     "trackIds": [
@@ -18,6 +18,7 @@
       "7b019d76-0542-87a0-ac7a-762495bdda67"
     ],
     "excludedTrackIds": [
+      "b1e0518c-065b-830b-833b-74e0ab32b9d2",
       "7b019d76-0542-87a0-ac7a-762495bdda67"
     ],
     "globalCuts": [
@@ -551,6 +552,24 @@
         "endSeconds": 2115.206447
       },
       {
+        "regionId": "dc64f322-d7aa-4ea9-a73c-f847fdef6cea",
+        "trackId": "03912fbb-10db-8c49-8572-46e71a47d2fe",
+        "startSeconds": 2201.624589,
+        "endSeconds": 2208.098243
+      },
+      {
+        "regionId": "a20c5b2a-b48e-4aed-8656-c0025c63f502",
+        "trackId": "03912fbb-10db-8c49-8572-46e71a47d2fe",
+        "startSeconds": 2265.162303,
+        "endSeconds": 2272.903285
+      },
+      {
+        "regionId": "943de226-1df5-427f-80ab-bbbe0cdbdb7d",
+        "trackId": "03912fbb-10db-8c49-8572-46e71a47d2fe",
+        "startSeconds": 2343.017442,
+        "endSeconds": 2345.415091
+      },
+      {
         "regionId": "4cd82a42-574a-4cdd-a384-e02d0d25c55a",
         "trackId": "c3e5dda5-1998-877c-a7c7-7dda41444823",
         "startSeconds": 26.509662,
@@ -1053,6 +1072,30 @@
         "trackId": "c3e5dda5-1998-877c-a7c7-7dda41444823",
         "startSeconds": 2159.905519,
         "endSeconds": 2171.996522
+      },
+      {
+        "regionId": "c929f1b7-ce56-4d5b-8794-260e6b40465b",
+        "trackId": "c3e5dda5-1998-877c-a7c7-7dda41444823",
+        "startSeconds": 2197.377324,
+        "endSeconds": 2202.343883
+      },
+      {
+        "regionId": "afdf33e6-e843-47fb-8374-0317a552891f",
+        "trackId": "c3e5dda5-1998-877c-a7c7-7dda41444823",
+        "startSeconds": 2208.851789,
+        "endSeconds": 2211.043927
+      },
+      {
+        "regionId": "c216d415-ca24-4dd8-bcdd-a6efd7961761",
+        "trackId": "c3e5dda5-1998-877c-a7c7-7dda41444823",
+        "startSeconds": 2274.513168,
+        "endSeconds": 2278.109643
+      },
+      {
+        "regionId": "59e95e60-4dc8-4312-981d-c205a5cf57ea",
+        "trackId": "deb852d5-5af7-8d4b-98fe-665fa78ee190",
+        "startSeconds": 2404.734321,
+        "endSeconds": 2408.668688
       }
     ],
     "trackProcessing": [
