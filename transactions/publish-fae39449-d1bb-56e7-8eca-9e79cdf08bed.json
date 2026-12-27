@@ -4,8 +4,8 @@
   "transactionId": "fae39449-d1bb-56e7-8eca-9e79cdf08bed",
   "idempotencyHash": "f83fbc9d2395e9a5015e41ed1e0597ada1db2a974dfc73d7b0b5b7ac96f35c21",
   "requestFingerprint": "d949fc1b68c4196bf5a2c436ca276fece06b7d63665e38ecea559c825b723cfd",
-  "revision": 5,
-  "state": "uploading",
+  "revision": 6,
+  "state": "finalizing",
   "sessionId": "d064df3b-e699-52cf-8a05-b824b6c3c959",
   "workflow": "speaker",
   "outputId": "6591084d-2b91-8d4a-8691-7cc3f982c5b5",
@@ -6887,5 +6887,5 @@
   "outputDescriptor": null,
   "failure": null,
   "createdAt": "2026-12-27T08:21:41.462Z",
-  "updatedAt": "2026-12-27T08:23:41.215Z"
+  "updatedAt": "2026-12-27T08:23:45.925Z"
 }
