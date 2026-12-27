@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sessionId": "d064df3b-e699-52cf-8a05-b824b6c3c959",
   "workflow": "speaker",
-  "draftRevision": 11,
-  "sourceSessionRevision": 12,
-  "savedAt": "2026-12-27T07:43:58.077Z",
+  "draftRevision": 12,
+  "sourceSessionRevision": 13,
+  "savedAt": "2026-12-27T07:45:10.771Z",
   "payloadSchema": "speaker/v1",
   "payload": {
     "trackIds": [
@@ -1568,38 +1568,38 @@
     "trackProcessing": [
       {
         "trackId": "03912fbb-10db-8c49-8572-46e71a47d2fe",
-        "enhancement": "off",
-        "leveling": "off",
+        "enhancement": "gentle",
+        "leveling": "on",
         "compression": "off"
       },
       {
         "trackId": "deb852d5-5af7-8d4b-98fe-665fa78ee190",
-        "enhancement": "off",
-        "leveling": "off",
+        "enhancement": "gentle",
+        "leveling": "on",
         "compression": "off"
       },
       {
         "trackId": "c3e5dda5-1998-877c-a7c7-7dda41444823",
-        "enhancement": "off",
-        "leveling": "off",
+        "enhancement": "gentle",
+        "leveling": "on",
         "compression": "off"
       },
       {
         "trackId": "22e3598a-ad6d-81e6-9a1c-63908007b6f2",
-        "enhancement": "off",
-        "leveling": "off",
+        "enhancement": "gentle",
+        "leveling": "on",
         "compression": "off"
       },
       {
         "trackId": "04fbf368-ee4d-8ff5-b095-8cccd8217b51",
-        "enhancement": "off",
-        "leveling": "off",
+        "enhancement": "gentle",
+        "leveling": "on",
         "compression": "off"
       },
       {
         "trackId": "d8ab8e7d-21ad-8cd4-9229-cea4ce28de34",
-        "enhancement": "off",
-        "leveling": "off",
+        "enhancement": "gentle",
+        "leveling": "on",
         "compression": "off"
       },
       {
