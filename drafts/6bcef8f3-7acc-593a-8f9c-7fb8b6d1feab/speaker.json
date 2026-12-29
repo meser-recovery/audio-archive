@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "6bcef8f3-7acc-593a-8f9c-7fb8b6d1feab",
+  "workflow": "speaker",
+  "draftRevision": 1,
+  "sourceSessionRevision": 2,
+  "savedAt": "2026-12-29T21:18:54.049Z",
+  "payloadSchema": "speaker/v1",
+  "payload": {
+    "trackIds": [
+      "cc3708c9-5c66-8d8e-b64e-6c88534d1bdb",
+      "4a7c02ea-7fbf-8b89-ba7d-7cd8385fb174",
+      "5800c7bd-7498-80c8-b93a-a87a63c8a792",
+      "b289e5d8-8d14-86bd-a08a-ac9337acbc46",
+      "afcff901-5ffd-8bfe-8ea5-c3d416c5c82c",
+      "6ea11238-ebe4-88c4-ac7d-2edf3fb37055",
+      "ecada798-4857-8a33-aeb3-e5538a6a87a8",
+      "1be7ca04-ca02-81b9-87d9-65093e44fe58",
+      "053d4925-4463-820d-92cf-485636081623",
+      "18fefbae-2993-8176-9b29-1ec8a1687e65",
+      "a6f2ceb8-e4cf-8dec-853e-4c5fe047fcf4"
+    ],
+    "excludedTrackIds": [
+      "a6f2ceb8-e4cf-8dec-853e-4c5fe047fcf4"
+    ],
+    "globalCuts": [],
+    "trackSilenceRegions": [],
+    "trackProcessing": [
+      {
+        "trackId": "cc3708c9-5c66-8d8e-b64e-6c88534d1bdb",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "4a7c02ea-7fbf-8b89-ba7d-7cd8385fb174",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "5800c7bd-7498-80c8-b93a-a87a63c8a792",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "b289e5d8-8d14-86bd-a08a-ac9337acbc46",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "afcff901-5ffd-8bfe-8ea5-c3d416c5c82c",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "6ea11238-ebe4-88c4-ac7d-2edf3fb37055",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "ecada798-4857-8a33-aeb3-e5538a6a87a8",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "1be7ca04-ca02-81b9-87d9-65093e44fe58",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "053d4925-4463-820d-92cf-485636081623",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "18fefbae-2993-8176-9b29-1ec8a1687e65",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      },
+      {
+        "trackId": "a6f2ceb8-e4cf-8dec-853e-4c5fe047fcf4",
+        "enhancement": "off",
+        "leveling": "off",
+        "compression": "off"
+      }
+    ]
+  }
+}

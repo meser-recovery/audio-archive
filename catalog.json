@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 167,
-  "updatedAt": "2026-12-29T21:00:32.939Z",
+  "revision": 168,
+  "updatedAt": "2026-12-29T21:18:54.543Z",
   "entries": [
     {
       "id": "0a291b10-91eb-51ee-a253-f9203aa8d78b",
@@ -64,13 +64,13 @@
       "title": "Zoom · 28.12.2026, 19:26 МСК",
       "recordedAt": "2026-12-28T16:26:50Z",
       "createdAt": "2026-12-29T20:52:44.587Z",
-      "updatedAt": "2026-12-29T21:00:24.063Z",
+      "updatedAt": "2026-12-29T21:18:54.297Z",
       "origin": "zoom_cloud",
       "lifecycle": "incoming",
       "sourceState": "available",
       "workflows": {
         "announcement": "new",
-        "speaker": "new"
+        "speaker": "in_progress"
       }
     },
     {
