@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "id": "df4d470890f6a4a1e6635374ace1c661e8779dbf756cce25db24d0e6915601eb",
+  "revision": 1,
+  "connectionId": "603c0548-ab43-46ff-8dfd-68a60f90c60d",
+  "connectionRevision": 1,
+  "occurrenceUuid": "K+ugtkquSwqSVgpEhAiMvQ==",
+  "recordedAt": "2026-12-28T16:26:50Z",
+  "title": "Zoom · 28.12.2026, 19:26 МСК",
+  "files": [
+    {
+      "id": "42c52909-5e9b-464f-ab23-d3ef5a518842",
+      "name": "Audio only - Asaf.m4a",
+      "sizeBytes": 30241823,
+      "startTime": "2026-12-28T18:27:54Z",
+      "endTime": "2026-12-28T19:28:11Z"
+    },
+    {
+      "id": "f439c2b2-b9f2-4491-b005-a49578d49b06",
+      "name": "Audio only - Zhenya - ז'ניה.m4a",
+      "sizeBytes": 22253824,
+      "startTime": "2026-12-28T18:27:54Z",
+      "endTime": "2026-12-28T19:28:11Z"
+    },
+    {
+      "id": "f2d9eaf0-ab67-4209-afb3-5be6d148ec41",
+      "name": "Audio only - AF.m4a",
+      "sizeBytes": 13333933,
+      "startTime": "2026-12-28T18:27:54Z",
+      "endTime": "2026-12-28T19:28:11Z"
+    },
+    {
+      "id": "ee750cd3-1672-4202-ac18-852f1d23e011",
+      "name": "Audio only - Дарья Овчинникова.m4a",
+      "sizeBytes": 8667410,
+      "startTime": "2026-12-28T18:27:54Z",
+      "endTime": "2026-12-28T19:28:11Z"
+    },
+    {
+      "id": "447c3bef-911c-4f08-b7d5-4d14d692b1f0",
+      "name": "Audio only - Nata.m4a",
+      "sizeBytes": 2482443,
+      "startTime": "2026-12-28T18:27:54Z",
+      "endTime": "2026-12-28T19:28:11Z"
+    },
+    {
+      "id": "4c0527d4-9640-41b5-8873-23514a00cbbd",
+      "name": "Audio only - Нина Ситник.m4a",
+      "sizeBytes": 2372451,
+      "startTime": "2026-12-28T18:27:54Z",
+      "endTime": "2026-12-28T19:28:11Z"
+    },
+    {
+      "id": "c0afbfea-82e8-40df-907d-7c435fcfc47d",
+      "name": "Audio only - Мирра.m4a",
+      "sizeBytes": 2329393,
+      "startTime": "2026-12-28T18:27:54Z",
+      "endTime": "2026-12-28T19:28:11Z"
+    },
+    {
+      "id": "f919193d-8109-4fba-b5b9-3b0eaf0e5a23",
+      "name": "Audio only - Vladislav Zh.m4a",
+      "sizeBytes": 2321731,
+      "startTime": "2026-12-28T18:27:54Z",
+      "endTime": "2026-12-28T19:28:11Z"
+    },
+    {
+      "id": "2c32c895-8016-42f2-a079-cca0c85d7934",
+      "name": "Audio only - Danik* гр Мэсэр.m4a",
+      "sizeBytes": 2114225,
+      "startTime": "2026-12-28T18:27:54Z",
+      "endTime": "2026-12-28T19:28:11Z"
+    },
+    {
+      "id": "c3b76f1e-b275-4a0f-9e21-e4e3c9b939a5",
+      "name": "Audio only - Levy.m4a",
+      "sizeBytes": 2101348,
+      "startTime": "2026-12-28T18:27:54Z",
+      "endTime": "2026-12-28T19:28:11Z"
+    },
+    {
+      "id": "1c067ed2-a8f7-4b52-ba03-c99819f35f0a",
+      "name": "Audio only - Danik* гр Мэсэр.m4a",
+      "sizeBytes": 2086546,
+      "startTime": "2026-12-28T18:27:54Z",
+      "endTime": "2026-12-28T19:28:11Z"
+    }
+  ],
+  "idempotencyKey": "zoom:df4d470890f6a4a1e6635374ace1c661e8779dbf756cce25db24d0e6915601eb",
+  "transactionId": "6bcef8f3-7acc-593a-8f9c-7fb8b6d1feab",
+  "state": "reserved",
+  "plan": null
+}
