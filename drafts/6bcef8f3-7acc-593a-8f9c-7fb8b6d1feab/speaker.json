@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sessionId": "6bcef8f3-7acc-593a-8f9c-7fb8b6d1feab",
   "workflow": "speaker",
-  "draftRevision": 7,
-  "sourceSessionRevision": 8,
-  "savedAt": "2026-12-30T02:09:45.392Z",
+  "draftRevision": 8,
+  "sourceSessionRevision": 9,
+  "savedAt": "2026-12-30T02:10:07.840Z",
   "payloadSchema": "speaker/v1",
   "payload": {
     "trackIds": [
