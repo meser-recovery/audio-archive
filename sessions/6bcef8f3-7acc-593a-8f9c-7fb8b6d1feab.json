@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": 10,
+  "revision": 11,
   "id": "6bcef8f3-7acc-593a-8f9c-7fb8b6d1feab",
   "title": "Zoom · 28.12.2026, 19:26 МСК",
   "recordedAt": "2026-12-28T16:26:50Z",
   "createdAt": "2026-12-29T20:52:44.587Z",
-  "updatedAt": "2026-12-30T02:11:27.669Z",
+  "updatedAt": "2026-12-31T09:22:02.364Z",
   "origin": {
     "kind": "zoom_cloud",
     "externalId": "df4d470890f6a4a1e6635374ace1c661e8779dbf756cce25db24d0e6915601eb"
@@ -260,7 +260,7 @@
       "status": "in_progress",
       "currentDraft": {
         "path": "drafts/6bcef8f3-7acc-593a-8f9c-7fb8b6d1feab/speaker.json",
-        "revision": 9
+        "revision": 10
       },
       "outputs": [],
       "deletedVersions": [],
