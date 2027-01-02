@@ -4,7 +4,7 @@
   "transactionId": "49009e6f-a102-51a7-98bb-bc35a639d0aa",
   "idempotencyHash": "f0655aa805d2f730b5ceb37a42f1249e43151cd6d3196b895ac7ea58ee25f889",
   "requestFingerprint": "89483a0777bd80649a8b99af8d9284bbd28398b67e5b2b37e33a95242edac099",
-  "revision": 1,
+  "revision": 2,
   "state": "uploading",
   "sessionId": "6bcef8f3-7acc-593a-8f9c-7fb8b6d1feab",
   "workflow": "speaker",
@@ -3453,7 +3453,17 @@
       }
     }
   },
-  "uploadedParts": [],
+  "uploadedParts": [
+    {
+      "blobId": "9c548073-edbd-8df1-b1ce-355627043144",
+      "partNumber": 1,
+      "assetName": "blob-9c548073-edbd-8df1-b1ce-355627043144-part-0001.bin",
+      "sizeBytes": 16777216,
+      "sha256": "6beaa75d43cb0d57ff8a42ef1c2b2fb53edc8cb2a414bf2496e17453f4110984",
+      "assetId": 987648725,
+      "downloadUrl": "https://github.com/meser-recovery/audio-archive/releases/download/audio-session-6bcef8f3-7acc-593a-8f9c-7fb8b6d1feab/blob-9c548073-edbd-8df1-b1ce-355627043144-part-0001.bin"
+    }
+  ],
   "recipeSnapshot": {
     "schemaVersion": 2,
     "workflow": "speaker",
@@ -6868,5 +6878,5 @@
   "outputDescriptor": null,
   "failure": null,
   "createdAt": "2027-01-02T04:36:26.488Z",
-  "updatedAt": "2027-01-02T04:36:26.488Z"
+  "updatedAt": "2027-01-02T04:37:04.640Z"
 }
